@@ -1,4 +1,4 @@
-Welcome to the mean-stack-project1 wiki!
+Welcome to the Quot-a-day wiki!
 ------------
 The initial outline of this project was to create a simple demonstration of MEAN stack. A simple feed based mechanism by which user can post Quotes ,just like tweets and view feeds of other users.
  ![Login page](https://raw.githubusercontent.com/edd791/mean-stack-project1/master/wiki-images/login-page.jpg)
